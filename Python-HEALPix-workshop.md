@@ -1,8 +1,8 @@
 # Key infos
 
 * 2 day workshop on Python code for HEALPix
-* Time: July 2 and 3, 2018 (TODO: when exactly?)
-* Location: CDS Strasbourg (TODO: where exactly?)
+* Time: July 2 and 3, 2018 (TODO: when exactly? + tentative agenda)
+* Location: CDS, Strasbourg Observatory, 11 rue de l'Universite  Strasbourg (TODO: GMaps link)
 * Contact: Thomas Boch <thomas.boch@astro.unistra.fr>
 
 ## Abstract
@@ -17,5 +17,8 @@ Everyone is welcome. If this is of interest to you or you have any questions, pl
 
 ## Participants
 
+* Matthieu Baumann (CDS, Strasbourg)
 * Thomas Boch (CDS, Strasbourg)
 * Christoph Deil (MPIK, Heidelberg)
+* Pierre Fernique (CDS, Strasbourg)
+
