@@ -9,7 +9,7 @@
 
 CDS Strasbourg is hosting a 2-day workshop on Python code and libraries for HEALPix.
 
-[HEALPix](https://en.wikipedia.org/wiki/HEALPix) is a pixelisation of the sky that is used more and more in astronomy. There are multiple Python packages that provide HEALPix functionality (especially [astropy-healpix](http://astropy-healpix.readthedocs.io/) and [healpy](https://github.com/healpy/healpy/)) and use HEALPix (e.g. [reproject](http://reproject.readthedocs.io/), [MOCPy](https://github.com/cds-astro/mocpy), [hips](https://hips.readthedocs.io/), [Gammapy](http://gammapy.org/).
+[HEALPix](https://en.wikipedia.org/wiki/HEALPix) is a pixelisation of the sky that is used more and more in astronomy. There are multiple Python packages that provide HEALPix functionality (especially [astropy-healpix](http://astropy-healpix.readthedocs.io/) and [healpy](https://github.com/healpy/healpy/)) or use HEALPix (e.g. [reproject](http://reproject.readthedocs.io/), [MOCPy](https://github.com/cds-astro/mocpy), [hips](https://hips.readthedocs.io/), [Gammapy](http://gammapy.org/)).
 
 The goal of the workshop is to bring together HEALPix experts and Python developers to exchange knowledge, and to discuss plans and continue work on the packages mentioned above, or other Python codes on HEALPix.
 
