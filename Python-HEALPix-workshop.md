@@ -27,7 +27,7 @@ Everyone is welcome. If this is of interest to you or you have any questions, pl
 |10:30-11:45|Presentation of existing Python libraries related to HEALPix<br>_(astropy_healpix, gammapy, hipspy, mocpy, ipyaladin, astroquery.cds, ...)_|
 |11:45-12:30|Presentation of existing libraries in other languages<br>_(Hipsgen, ...)_|
 |12:30-14:00|Lunch|
-|14:00-15:00|What is missing?<br><ul><li>HiPS generation from Python</li><li>Access to progenitors</li><li>...</li></ul>|
+|14:00-15:00|What is missing?<br><ul><li>HiPS generation from Python</li><li>Access to HiPS progenitors</li><li>...</li></ul>|
 |15:00-17:00|Hack session|
 
 ### July 3
