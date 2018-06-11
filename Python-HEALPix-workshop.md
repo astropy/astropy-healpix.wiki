@@ -36,7 +36,8 @@ Everyone is welcome. If this is of interest to you or you have any questions, pl
 | -- | -- |
 |09:00-12:00|TBD|
 |12:00-13:30|Lunch|
-|13:30-16:00|TBD|
+|13:30-14:30|Status and plans for astropy.healpix (with remote participation from T. Robitaille and L. Singer if possible)|
+|14:30-16:00|Hack session|
 |16:00-17:00 |Summary, wrap-up and conclusion |
 
 ## Participants
