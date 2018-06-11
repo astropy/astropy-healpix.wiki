@@ -24,12 +24,20 @@ Everyone is welcome. If this is of interest to you or you have any questions, pl
 |10:00-10:15|Coffee|
 |10:15-10:20|Logistics|
 |10:20-10:30|Round table|
-|10:30-11:45|Presentation of existing Python libraries related to HEALPix<br>_(astropy_healpix, hipspy, mocpy, ipyaladin, astroquery.cds, ...)_|
+|10:30-11:45|Presentation of existing Python libraries related to HEALPix<br>_(astropy_healpix, gammapy, hipspy, mocpy, ipyaladin, astroquery.cds, ...)_|
 |11:45-12:30|Presentation of existing libraries in other languages<br>_(Hipsgen, ...)_|
-
+|12:30-14:00|Lunch|
+|14:00-15:00|What is missing?<br><ul><li>HiPS generation from Python</li><li>Access to progenitors</li><li>...</li></ul>|
+|15:00-17:00|TBD|
 
 ### July 3
 
+|Time| |
+| -- | -- |
+|09:00-12:00|TBD|
+|12:00-13:30|Lunch|
+|13:30-16:00|TBD|
+|16:00-17:00 |Summary, wrap-up and conclusion |
 
 ## Participants
 
