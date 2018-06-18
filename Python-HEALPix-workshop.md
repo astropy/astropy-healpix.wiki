@@ -44,6 +44,7 @@ Everyone is welcome. If this is of interest to you or you have any questions, pl
 
 * Matthieu Baumann (CDS, Strasbourg)
 * Thomas Boch (CDS, Strasbourg)
-* Christoph Deil (MPIK, Heidelberg)
 * Pierre Fernique (CDS, Strasbourg)
+* Christoph Deil (MPIK, Heidelberg)
+* Axel Donath (MPIK, Heidelberg)
 
