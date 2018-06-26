@@ -1,6 +1,6 @@
 # Key infos
 
-* 2 day workshop on Python code for HEALPix
+* 2 day workshop on Python code for HEALPix/HiPS
 * Time: July 2 and 3, 2018 (see [agenda](#agenda) for details)
 * Location: CDS, [Strasbourg Observatory, 11 rue de l'Universite, Strasbourg](https://goo.gl/maps/MNWgZLRuZRP2)<br>The workshop will take place in the Dome building, _salle de réunion "Coupole"_
 * Contact: Thomas Boch <thomas.boch@astro.unistra.fr>
