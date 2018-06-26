@@ -49,4 +49,6 @@ Everyone is welcome. If this is of interest to you or you have any questions, pl
 * Christoph Deil (MPIK, Heidelberg)
 * Axel Donath (MPIK, Heidelberg)
 * F-X Pineau (CDS, Strasbourg)
+* André Schaaff (CDS, Strasbourg) - Monday
+
 
