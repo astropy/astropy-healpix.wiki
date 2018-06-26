@@ -33,7 +33,6 @@ Everyone is welcome. If this is of interest to you or you have any questions, pl
 | |_ipyaladin_ - T. Boch|
 | |_MOCPy_ - M. Baumann|
 | |_astroquery.cds_ - M. Baumann|
-
 |12:00-12:30|Presentation of existing libraries in other languages<br>_(Hipsgen, ...)_|
 |12:30-14:00|Lunch|
 |14:00-15:00|What is missing?<br><ul><li>HiPS generation from Python</li><li>Access to HiPS original images</li><li>hipspy: cache management, fast cutout generation</li><li>...</li></ul>|
