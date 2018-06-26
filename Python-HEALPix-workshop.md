@@ -24,9 +24,17 @@ Everyone is welcome. If this is of interest to you or you have any questions, pl
 |10:00-10:15|Coffee|
 |10:15-10:20|Logistics|
 |10:20-10:30|Round table|
-|10:30-11:45|Presentation of existing Python libraries related to HEALPix<br>
-_astropy_healpix_ - C. Deil<br>_gammapy_ C. Deil<br><br>_(astropy_healpix, gammapy, hipspy, mocpy, ipyaladin, astroquery.cds, ...)_|
-|11:45-12:30|Presentation of existing libraries in other languages<br>_(Hipsgen, ...)_|
+|10:30-10:50|Existing Python libraries related to HEALPix|
+| |_astropy_healpix_ - C. Deil|
+| |_gammapy_ - C. Deil|
+|10:50-11:20|HiPS and MOC - P. Fernique|
+|11:20-12:00|Existing Python libraries related to HEALPix (continued)|
+| |_hipspy_ - T. Boch|
+| |_ipyaladin_ - T. Boch|
+| |_MOCPy_ - M. Baumann|
+| |_astroquery.cds_ - M. Baumann|
+
+|12:00-12:30|Presentation of existing libraries in other languages<br>_(Hipsgen, ...)_|
 |12:30-14:00|Lunch|
 |14:00-15:00|What is missing?<br><ul><li>HiPS generation from Python</li><li>Access to HiPS original images</li><li>hipspy: cache management, fast cutout generation</li><li>...</li></ul>|
 |15:00-17:00|Hack session|
