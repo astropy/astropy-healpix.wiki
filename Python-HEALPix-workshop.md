@@ -30,7 +30,7 @@ Everyone is welcome. If this is of interest to you or you have any questions, pl
 |10:50-11:20|HiPS and MOC - P. Fernique|
 |11:20-12:00|Existing Python libraries related to HEALPix (continued)|
 | |_hipspy_ - T. Boch|
-| |_ipyaladin_ - T. Boch|
+| |_ipyaladin_ ([slides](https://docs.google.com/presentation/d/e/2PACX-1vTmxyZDUZPWtHcSW2I_mN8MgodzRes5dbVigEYRMAWOP2EsQhaL8t3z5HR0k_juNHG4gR_r0JpC2OKM/pub?start=false&loop=false&delayms=3000)) - T. Boch|
 | |_MOCPy_ - M. Baumann|
 | |_astroquery.cds_ - M. Baumann|
 |12:00-12:30|Presentation of existing libraries in other languages<br>_(Hipsgen, ...)_|
