@@ -33,7 +33,9 @@ Everyone is welcome. If this is of interest to you or you have any questions, pl
 | |_ipyaladin_ ([slides](https://docs.google.com/presentation/d/e/2PACX-1vTmxyZDUZPWtHcSW2I_mN8MgodzRes5dbVigEYRMAWOP2EsQhaL8t3z5HR0k_juNHG4gR_r0JpC2OKM/pub?start=false&loop=false&delayms=3000)) - T. Boch|
 | |_MOCPy_ - M. Baumann|
 | |_astroquery.cds_ - M. Baumann|
-|12:00-12:30|Presentation of existing libraries in other languages<br>_(Hipsgen, ...)_|
+|12:00-12:30|Presentation of existing libraries in other languages|
+| |_Hipsgen_ - P. Fernique |
+| | _CDS HEALPix Java library_ - FX Pineau|
 |12:30-14:00|Lunch|
 |14:00-15:00|What is missing?<br><ul><li>HiPS generation from Python</li><li>Access to HiPS original images</li><li>hipspy: cache management, fast cutout generation</li><li>...</li></ul>|
 |15:00-17:00|Hack session|
