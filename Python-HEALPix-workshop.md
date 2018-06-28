@@ -25,8 +25,8 @@ Everyone is welcome. If this is of interest to you or you have any questions, pl
 |10:15-10:20|Logistics|
 |10:20-10:30|Round table|
 |10:30-10:50|Existing Python libraries related to HEALPix|
-| |_astropy_healpix_ - C. Deil|
-| |_gammapy_ - C. Deil|
+| |_astropy_healpix_ [slides](https://docs.google.com/presentation/d/1ewbKWRneSWkMVyio-WL3GA9gir1oUuF2OfaWObT20G4/edit?usp=sharing), [package](https://github.com/astropy/astropy-healpix) - C. Deil|
+| |_gammapy_ [slides](https://docs.google.com/presentation/d/1rJ1KOX24iWQFnx8w231XXkFwufeUC4CktgZCNsVCC74/edit?usp=sharing), [package](https://github.com/gammapy/gammapy) - C. Deil|
 |10:50-11:20|HiPS and MOC - P. Fernique|
 |11:20-12:00|Existing Python libraries related to HEALPix (continued)|
 | |_hipspy_ - T. Boch|
