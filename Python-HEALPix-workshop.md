@@ -31,8 +31,8 @@ Everyone is welcome. If this is of interest to you or you have any questions, pl
 |11:20-12:00|Existing Python libraries related to HEALPix (continued)|
 | |_hipspy_ ([slides](https://docs.google.com/presentation/d/e/2PACX-1vQAQPUN9-xkWGqlAdq40aqJEg7TyiJdhpIZELurGKJlUURlKjAmCdIEfzkyYKijRe033hXTJTv30h8K/pub?start=false&loop=false&delayms=3000)) - T. Boch|
 | |_ipyaladin_ ([slides](https://docs.google.com/presentation/d/e/2PACX-1vTmxyZDUZPWtHcSW2I_mN8MgodzRes5dbVigEYRMAWOP2EsQhaL8t3z5HR0k_juNHG4gR_r0JpC2OKM/pub?start=false&loop=false&delayms=3000)) - T. Boch|
-| |_MOCPy_ - M. Baumann|
-| |_astroquery.cds_ - M. Baumann|
+| |_MOCPy_ ([slides](https://docs.google.com/presentation/d/1YNIvMTXoSwLP_rII2wh9erJB9j80oYb-7Gfn2GDnVMI/edit?usp=sharing)) - M. Baumann|
+| |_astroquery.cds_ ([slides](https://docs.google.com/presentation/d/1ac8uS3plxquljliPfhREkuy_u3XEhfa7NcY0vTfWDPg/edit?usp=sharing)) - M. Baumann|
 |12:00-12:30|Presentation of existing libraries in other languages|
 | |_Hipsgen_ - P. Fernique |
 | | _CDS HEALPix Java library_ - FX Pineau|
